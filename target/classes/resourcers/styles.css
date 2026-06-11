@@ -1,0 +1,57 @@
+/* styles.css */
+
+/* Fondo principal y fuente */
+.root {
+    -fx-background-color: #F5F7FA;
+    -fx-font-family: "Segoe UI", Arial;
+}
+
+/* Título */
+.lbl-titulo {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7B2D8B;
+}
+
+/* Botón Calcular */
+.btn-primary {
+    -fx-background-color: #7B2D8B;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-padding: 10 24;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #9B3DAB;
+}
+
+/* Botón Limpiar */
+.btn-secondary {
+    -fx-background-color: transparent;
+    -fx-border-color: #7B2D8B;
+    -fx-text-fill: #7B2D8B;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #F3E5F5;
+}
+
+/* Campos de texto */
+.text-field {
+    -fx-border-color: #D3D1C7;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.text-field:focused {
+    -fx-border-color: #7B2D8B;
+    -fx-effect: dropshadow(gaussian, rgba(123,45,139,0.25), 4, 0, 0, 0);
+}
+
+/* Resultado IMC */
+.lbl-resultado {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
